@@ -3,6 +3,12 @@
 
 | **Feature** | **Version 2.0 (WP 8.1)** | **Version 1.2 (WP 8)** |
 | ----------- | ------------------------ | ---------------------- |
+| **General information about the phone** | | |
+| Device name | X | |
+| Manufacturer | X | X |
+| Hardware version | X | X |
+| Firmware version | X | X |
+| Operator | | X |
 | **Battery and power** | | |
 | Battery status information availability | X | X |
 | Power source (is connected to charger) | | X |
@@ -39,3 +45,11 @@
 | SensorCode: Place monitor API | X | |
 | SensorCode: Step counter API | X | |
 | SensorCode: Track point monitor API | X | |
+| **Other harware properties** | | |
+| Processor count | X | |
+| SD card present | X | X |
+| Vibra availability | X | X |
+| FM radio availability | | X |
+| **Theme** | | |
+| Theme (dark/light) | X | X |
+| Theme accent color | X | X |
