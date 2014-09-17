@@ -1,5 +1,23 @@
+Phone Info is an example application for retrieving both static and dynamic
+properties of a Windows Phone device.
 
-## Feature comparison ##
+![Fixed features view on Nokia Lumia 930 (Windows Phone 8.1 version)](https://raw.github.com/nokia-developer/phone-info/master/doc/screenshots_wp8_1/pi_fixed_small.png)&nbsp;
+![Dynamic features view on Nokia Lumia 930 (Windows Phone 8.1 version)](https://raw.github.com/nokia-developer/phone-info/master/doc/screenshots_wp8_1/pi_dynamic_small.png)&nbsp;
+![Camera features view Nokia Lumia 930 (Windows Phone 8.1 version)](https://raw.github.com/nokia-developer/phone-info/master/doc/screenshots_wp8_1/pi_camera_1_small.png)&nbsp;
+![Sensor features view on Nokia Lumia 930 (Windows Phone 8.1 version)](https://raw.github.com/nokia-developer/phone-info/master/doc/screenshots_wp8_1/pi_sensors_2_small.png)
+
+*Screenshots from Windows Phone 8.1 version running on Nokia Lumia 930.*
+
+## Implementation ##
+
+`DeviceProperties` is the class, which resolves all the device features (see the
+list of features below). In version 2.0 the class is compatible with universal
+apps although the UI of Phone Info app is implemented only for Windows Phone.
+In other words, you can include the class in your own Windows 8.1 application.
+As-is, the `DeviceProperties` class in Phone Info 2.0 is dependent on SensorCore
+APIs.
+
+## Features ##
 
 | **Feature** | **Version 2.0 (WP 8.1)** | **Version 1.2 (WP 8)** |
 | ----------- | ------------------------ | ---------------------- |
@@ -53,3 +71,42 @@
 | **Theme** | | |
 | Theme (dark/light) | X | X |
 | Theme accent color | X | X |
+
+## Including `DeviceProperties` class to your own project ##
+
+Note: These instructions apply for Phone Info version 2.0 only.
+
+`DeviceProperties` class can be easily taken into use in any Windows (Phone) 8.1
+project. The only thing you have to change is the namespace of the class to
+match your own project. Since Phone Info 2.0 resolves also SensorCore API
+availability, `DeviceProperties` class is dependent on SensorCore API, which can
+be installed via Nuget package manager. If you don't utilise SensorCore APIs in
+your project, you can comment out SensorCore specific code to avoid the need of
+installing the packages.
+
+To resolve the device properties you must first acquire the `DeviceProperties`
+instance (the class is a singleton). Since some of the device properties need to
+be resolved asynchronously, `IsReadyChanged` event is implemented to provide
+information, when the resolving of the properties is complete.
+
+In `App` class or e.g. on your main page add the following:
+
+```cs
+    DeviceProperties deviceProperties = DeviceProperties.GetInstance();
+    deviceProperties.IsReadyChanged += OnPropertiesResolvedChanged;
+    deviceProperties.ResolveAsync();
+```
+
+Implement the event handler so that you know, when you can safely use the values
+provided by `DeviceProperties`:
+
+```cs
+    private void OnPropertiesResolvedChanged(object sender, bool e)
+    {
+        if (e)
+        {
+            // Properties have been resolved
+            // Do whatever you want with them here
+        }
+    }
+```
