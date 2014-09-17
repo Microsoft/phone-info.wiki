@@ -92,21 +92,21 @@ information, when the resolving of the properties is complete.
 In `App` class or e.g. on your main page add the following:
 
 ```cs
-    DeviceProperties deviceProperties = DeviceProperties.GetInstance();
-    deviceProperties.IsReadyChanged += OnPropertiesResolvedChanged;
-    deviceProperties.ResolveAsync();
+DeviceProperties deviceProperties = DeviceProperties.GetInstance();
+deviceProperties.IsReadyChanged += OnPropertiesResolvedChanged;
+deviceProperties.ResolveAsync(); // Starts resolving the device properties
 ```
 
 Implement the event handler so that you know, when you can safely use the values
 provided by `DeviceProperties`:
 
 ```cs
-    private void OnPropertiesResolvedChanged(object sender, bool e)
+private void OnPropertiesResolvedChanged(object sender, bool e)
+{
+    if (e)
     {
-        if (e)
-        {
-            // Properties have been resolved
-            // Do whatever you want with them here
-        }
+        // Properties have been resolved
+        // Do whatever you want with them here
     }
+}
 ```
