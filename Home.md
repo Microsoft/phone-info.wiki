@@ -116,3 +116,8 @@ private void OnPropertiesResolvedChanged(object sender, bool e)
     }
 }
 ```
+
+## Downloads ##
+
+| **Phone Info 2.0** | Compatibility: Windows (Phone) 8.1 | [Source code (zip)](https://github.com/nokia-developer/phone-info/archive/v2.0.zip) | [Source code (tar.gz)](https://github.com/nokia-developer/phone-info/archive/v2.0.tar.gz) | [Windows Phone 8.1 binary (appxbundle)](https://github.com/nokia-developer/phone-info/releases/download/v2.0/PhoneInfo_2.0.0.0_arm.appxbundle) |
+| **Phone Info 1.2** | Compatibility: Windows Phone 8.0 | [Source code (zip)](https://github.com/nokia-developer/phone-info/archive/v1.2.zip) | [Source code (tar.gz)](https://github.com/nokia-developer/phone-info/archive/v1.2.tar.gz) | [Windows Phone 8.0 binary (xap)](https://github.com/nokia-developer/phone-info/releases/download/v1.2/PhoneInfo_Release_AnyCPU.xap) |
