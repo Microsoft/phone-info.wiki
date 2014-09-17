@@ -107,6 +107,12 @@ private void OnPropertiesResolvedChanged(object sender, bool e)
     {
         // Properties have been resolved
         // Do whatever you want with them here
+
+        // Example: Dump back camera photo resolutions to debug output
+        foreach (var resolution in DeviceProperties.GetInstance().BackCameraPhotoResolutions)
+        {
+            System.Diagnostics.Debug.WriteLine(resolution);
+        }
     }
 }
 ```
