@@ -14,8 +14,8 @@ properties of a Windows Phone device.
 list of features below). In version 2.0 the class is compatible with universal
 apps although the UI of Phone Info app is implemented only for Windows Phone.
 In other words, you can include the class in your own Windows 8.1 application.
-As-is, the `DeviceProperties` class in Phone Info 2.0 is dependent on SensorCore
-APIs.
+`DeviceProperties` class in Phone Info 2.0 is dependent on SensorCore API
+package, which can be installed via Nuget package manager.
 
 ## Features ##
 
