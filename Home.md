@@ -1,10 +1,10 @@
 Phone Info is an example application for retrieving both static and dynamic
 properties of a Windows Phone device.
 
-![Fixed features view on Nokia Lumia 930 (Windows Phone 8.1 version)](https://raw.github.com/nokia-developer/phone-info/master/doc/screenshots_wp8_1/pi_fixed_small.png)&nbsp;
-![Dynamic features view on Nokia Lumia 930 (Windows Phone 8.1 version)](https://raw.github.com/nokia-developer/phone-info/master/doc/screenshots_wp8_1/pi_dynamic_small.png)&nbsp;
-![Camera features view Nokia Lumia 930 (Windows Phone 8.1 version)](https://raw.github.com/nokia-developer/phone-info/master/doc/screenshots_wp8_1/pi_camera_1_small.png)&nbsp;
-![Sensor features view on Nokia Lumia 930 (Windows Phone 8.1 version)](https://raw.github.com/nokia-developer/phone-info/master/doc/screenshots_wp8_1/pi_sensors_2_small.png)
+![Fixed features view on Nokia Lumia 930 (Windows Phone 8.1 version)](https://raw.github.com/Microsoft/phone-info/master/doc/screenshots_wp8_1/pi_fixed_small.png)&nbsp;
+![Dynamic features view on Nokia Lumia 930 (Windows Phone 8.1 version)](https://raw.github.com/Microsoft/phone-info/master/doc/screenshots_wp8_1/pi_dynamic_small.png)&nbsp;
+![Camera features view Nokia Lumia 930 (Windows Phone 8.1 version)](https://raw.github.com/Microsoft/phone-info/master/doc/screenshots_wp8_1/pi_camera_1_small.png)&nbsp;
+![Sensor features view on Nokia Lumia 930 (Windows Phone 8.1 version)](https://raw.github.com/Microsoft/phone-info/master/doc/screenshots_wp8_1/pi_sensors_2_small.png)
 
 *Screenshots from Windows Phone 8.1 version running on Nokia Lumia 930.*
 
